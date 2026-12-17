@@ -1,0 +1,22 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #0b0b14;
+  color: #9aa0c0;
+  font-family: monospace;
+}
+
+#game {
+  width: min(100vw, calc(100vh * 16 / 9 - 60px));
+  aspect-ratio: 16 / 9;
+  image-rendering: pixelated;
+  background: #000;
+}
+
+.help { font-size: 14px; }
